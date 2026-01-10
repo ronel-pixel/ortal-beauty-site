@@ -1,0 +1,127 @@
+.Navbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    direction: rtl;
+    margin-right: 15px;
+    padding-right: 20px;
+}
+
+.menu-btn {
+    background: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1010;
+    display: block;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.menu-btn:focus {
+    outline: none;
+    border: none;
+}
+
+.hamburger-box {
+    width: 30px;
+    height: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.4s ease-in-out;
+}
+
+.line {
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease-in-out;
+}
+
+.menu-btn.active .hamburger-box {
+    transform: rotate(90deg);
+}
+
+.menu-dropdown {
+    position: absolute;
+    top: 55px;
+    left: auto;
+    background-color: #c8baa9;
+    padding-top: 20px;
+    border-radius: 8px;
+    min-width: 220px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 1004;
+}
+
+.menu-dropdown.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.menu-dropdown ul {
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+}
+
+.menu-dropdown a {
+  display: block;
+  padding: 12px 25px;
+  text-decoration: none;
+  color: #3c3b38;
+  font-weight: 500;
+  text-align: center;
+  transition: background 0.2s;
+}
+
+.menu-dropdown a:hover {
+  background-color: #f3f3f3;
+  color: #5c3404;
+}
+
+/* Navbar Mobile Styles */
+@media (max-width: 768px) {
+
+    .Navbar {
+        margin-right: 20px;
+        padding-right: 0px;
+    }
+  /* הכפתור עצמו - נגדיל מעט את שטח הלחיצה לאגודל */
+  .menu-btn {
+    padding: 12px;
+  }
+
+  .hamburger-box {
+    width: 26px; /* הקטנה קלה של הפסים */
+    height: 20px;
+  }
+
+  /* התפריט שנפתח - שיתפרס על רוב המסך במובייל */
+  .menu-dropdown {
+    position: fixed; /* שיצוף מעל הכל */
+    top: 60px;       /* גובה ההדר במובייל */
+    right: 0;
+    left: 0;
+    width: 100%;     /* רוחב מלא של הטלפון */
+    min-width: unset;
+    border-radius: 0;
+  }
+
+  .menu-dropdown ul {
+    padding: 0;
+  }
+
+  .menu-dropdown a {
+    padding: 18px 0; /* שטח לחיצה גבוה יותר */
+    text-align: center; /* במובייל עדיף טקסט ממורכז בתפריט */
+    font-size: 1.1rem;
+  }
+}

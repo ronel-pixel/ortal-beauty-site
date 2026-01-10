@@ -1,0 +1,45 @@
+
+.ContactDetails {
+    text-align: center; /* מירכוז הטקסט כבקשתך */
+    max-width: 250px;
+}
+
+.ContactDetails p {
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    letter-spacing: 1px; /* שיפור: ריווח אותיות לכותרת נותן מראה הייטקי */
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item {
+    font-size: 0.85rem; /* טקסט קטן כבקשתך */
+}
+
+.contact-text strong {
+    color: #444;
+    font-size: 0.8rem; /* שיפור: הכותרת הקטנה (טלפון/אימייל) עוד יותר קטנה מהערך */
+}
+
+.contact-text a {
+    text-decoration: none;
+    color: #000;
+    transition: color 0.3s;
+}
+
+.contact-text a:hover {
+    color: #ffffff; /* שינוי צבע בהובר */
+}
+
+.contact-icon {
+    margin-bottom: 5px; /* שיפור: מרווח בין האייקון לטקסט כי הם אחד מעל השני במירכוז */
+    display: block;
+    font-size: 1.2rem;
+}

@@ -1,0 +1,29 @@
+.Layout {
+    display: grid;
+    /* הגדרת 3 שורות: הדר (אוטומטי), תוכן (גמיש), פוטר (אוטומטי) */
+    grid-template-rows: auto 1fr auto; 
+    grid-template-columns: 100%; /* טור אחד שתופס 100% מהרוחב */
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    grid-row: 1; /* שורה ראשונה */
+    grid-column: 1;
+}
+
+main {
+    grid-row: 2; /* שורה שנייה - המרכז */
+    grid-column: 1;
+    width: 100%;
+    padding-top: 80px; /* השארתי כדי שהתוכן לא ייכנס מתחת להדר ה-Fixed */
+    box-sizing: border-box;
+}
+
+footer {
+    grid-row: 3; /* שורה שלישית - תחתית */
+    grid-column: 1;
+    width: 100%;
+}

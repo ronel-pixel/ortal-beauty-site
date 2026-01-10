@@ -1,0 +1,32 @@
+/* Outer wrapper - handles overflow and viewport */
+.testimonials-wrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 30px 0;
+    direction: ltr; /* Use LTR for transform calculations */
+}
+
+/* Inner container - holds all cards and can be translated */
+.Testimonials {
+    display: flex;
+    gap: 10px;
+    width: fit-content;
+    will-change: transform;
+    scroll-behavior: smooth;
+    justify-content: flex-start; /* Start from left for easier calculation */
+    direction: ltr; /* Use LTR for easier positioning calculations */
+    padding: 0;
+    margin: 0;
+}
+
+/* --- התאמה למובייל --- */
+@media (max-width: 768px) {
+    .testimonials-wrapper {
+        padding: 20px 0;
+    }
+    
+    .Testimonials {
+        gap: 8px;
+    }
+}

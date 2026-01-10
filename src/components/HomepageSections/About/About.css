@@ -1,0 +1,174 @@
+/* --- עיצוב כללי (Desktop) --- */
+.About {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    direction: rtl;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #c8baa9;
+    flex-shrink: 0;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-title h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.profile-title p {
+    margin: 0;
+    color: #a3988a;
+    font-weight: 500;
+}
+
+.professional-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.professional-info div {
+    margin-bottom: 5px !important;
+}
+
+.professional-info h3 {
+    font-size: 1.1rem;
+    border-right: 4px solid #c8baa9;
+    padding-right: 12px;
+    margin: 0 0 4px 0 !important;
+}
+
+.professional-info p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0 !important;
+    padding-right: 16px;
+}
+
+/* --- ריבועי הסטטיסטיקה --- */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.stat-box {
+    background-color: #888580;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px 5px;
+    text-align: center;
+    min-height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.3s ease; /* האנימציה של הגדילה */
+    cursor: pointer;
+    color: #c8baa9;
+}
+
+/* --- הוספת ה-Hover מחדש --- */
+.stat-box:hover {
+    transform: scale(1.1); /* גדילה ב-10% */
+    background-color: #bdb9b2;
+    border-color: #c8baa9;
+    box-shadow: 0 10px 20px rgba(200, 186, 169, 0.3);
+    z-index: 1; /* מוודא שהריבוע שגדל לא נחתך על ידי האחרים */
+    color: #888580;
+}
+
+.stat-box .number {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.stat-box .label {
+    font-size: 0.9rem;
+    color: #f3f3f3;
+}
+
+/* --- גרסת דסקטופ --- */
+.stat-box .institute {
+    font-size: 1.1rem;      /* גודל נוכח אך לא מוגזם */
+    font-weight: 700;       /* הדגשה ברורה (Bold) אבל נקייה */
+    color: #c8baa9;        /* צבע הבז' הממותג */
+    display: block;
+    margin-top: 4px;
+    letter-spacing: 0.5px;  /* מעט מרווח בין האותיות למראה יוקרתי */
+    line-height: 1.2;
+}
+
+.stat-box .institute:hover {
+    color: #888580;
+}
+
+/* --- גרסת מובייל --- */
+@media (max-width: 768px) {
+    .About {
+        padding: 0 15px 20px 15px;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        margin-top: -30px; /* האפקט של הגלישה מתחת להדר */
+        margin-bottom: 25px;
+    }
+
+    .profile-image {
+        width: 110px;
+        height: 110px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    .stat-box {
+        min-height: 75px;
+        padding: 8px 2px;
+    }
+
+    /* החלשת האפקט במובייל כדי שלא יתקע את הגלילה עם האצבע */
+    .stat-box:hover {
+        transform: scale(1.05);
+    }
+
+    .stat-box .number {
+        font-size: 1.1rem;
+    }
+
+    .stat-box .label {
+        font-size: 0.65rem;
+    }
+
+    .stat-box .institute {
+        font-size: 0.8rem;    /* הקטנה משמעותית כדי למנוע גלישה */
+        font-weight: 700;     /* נשאר מודגש כדי לשמור על ההיררכיה */
+        margin-top: 2px;
+        line-height: 1.1;
+        white-space: nowrap;  /* מונע מהשם "ירין שחף" להישבר לשתי שורות */
+    }
+}

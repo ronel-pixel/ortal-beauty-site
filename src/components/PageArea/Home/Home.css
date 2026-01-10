@@ -1,0 +1,17 @@
+.Home {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* זה הקסם שגורם לניווט להחליק בצורה חלקה במקום לקפוץ */
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    min-height: 50vh; /* נותן לכל חלק נוכחות */
+    width: 100%;
+    padding: 80px 5%; /* רווח קבוע בין החלקים */
+    box-sizing: border-box;
+}

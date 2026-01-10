@@ -1,0 +1,61 @@
+.Header {
+	position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #c8baa9;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.logo-wrapper {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 10px;
+    
+    width: 110px;
+    height: 110px;
+    background-color: #c8baa9;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1020;
+}
+
+.logo-wrapper img {
+    width: 100%;
+    height: auto;
+
+}
+
+/* למכשירים ניידים (פלאפונים) */
+@media (max-width: 768px) {
+  .Header {
+    height: 60px; /* הדר נמוך יותר במובייל */
+    padding: 0 20px;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+
+  .logo-wrapper {
+    width: 75px;      /* במקום 120 שהיה בדסקטופ */
+    height: 75px;     /* חייב להיות שווה לרוחב כדי שיישאר עיגול */
+    top: 5px;         /* פחות בולט למעלה */
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* צל עדין יותר */
+  }
+
+
+.logo-wrapper img {
+    width: 100%;       /* שהתמונה בפנים לא תיחנק */
+  }
+}

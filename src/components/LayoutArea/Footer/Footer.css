@@ -1,0 +1,234 @@
+.Footer {
+    background-color: #3c3b38; /* Dark charcoal for luxury bottom */
+    width: 100%;
+    box-sizing: border-box;
+    padding: 60px 5% 40px; 
+    direction: rtl;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* --- ניווט (NavLinks) --- */
+.footer-nav {
+    text-align: right;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-nav a {
+    display: block;
+    color: #e8e5e0; /* Light beige for luxury */
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-nav a:hover {
+    color: #c8baa9; /* Gold/beige hover */
+}
+
+/* --- Contact Section --- */
+.contact-section {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.contact-heading {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #c8baa9; /* Gold accent */
+    margin: 0 0 20px 0;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.contact-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.icon-placeholder {
+    width: 24px;
+    height: 24px;
+    /* Placeholder for react-icons - user will style icons here */
+}
+
+/* --- פרטי קשר (ContactDetails) --- */
+.contact-section .ContactDetails {
+    text-align: right; 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    max-width: none;
+}
+
+.contact-section .ContactDetails p {
+    display: none; /* Hide the duplicate "צרי קשר" heading */
+}
+
+.contact-section .ContactDetails .contact-list {
+    align-items: flex-end;
+}
+
+.contact-section .ContactDetails a {
+    color: #e8e5e0; /* Light beige */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-section .ContactDetails a:hover {
+    color: #c8baa9; /* Gold/beige hover */
+}
+
+.contact-section .ContactDetails .contact-text {
+    text-align: right;
+    color: #e8e5e0;
+}
+
+.contact-section .ContactDetails .contact-text strong {
+    color: #c8baa9; /* Gold for labels */
+}
+
+/* --- Secret Admin Link Separator --- */
+.footer-separator {
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    margin: 30px 0 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    outline: none;
+    border: none;
+    background: none;
+}
+
+.footer-separator:hover .separator-line {
+    opacity: 0.8;
+    background: linear-gradient(to left, transparent, #c8baa9, transparent);
+}
+
+.footer-separator:focus {
+    outline: none;
+}
+
+.footer-separator:focus-visible .separator-line {
+    opacity: 0.8;
+}
+
+.separator-line {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to left, transparent, rgba(136, 133, 128, 0.6), transparent);
+    margin: 0;
+    padding: 0;
+    opacity: 0.4;
+    transition: all 0.3s ease;
+    width: 100%;
+    display: block;
+}
+
+/* --- Credits Section --- */
+.credits-section {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(136, 133, 128, 0.3); /* Subtle top border */
+}
+
+.credits-text {
+    color: #888580; /* Muted beige */
+    font-size: 0.85rem;
+    font-weight: 300;
+    letter-spacing: 1.5px;
+    margin: 0;
+    font-family: 'Georgia', 'Times New Roman', serif; /* Luxury serif font */
+    text-transform: uppercase;
+}
+
+/* --- גרסת מובייל (Responsive) --- */
+@media (max-width: 768px) {
+    .Footer {
+        padding: 40px 20px 30px;
+        gap: 30px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-nav {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-section {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contact-icons {
+        justify-content: center;
+    }
+
+    /* סידור פרטי הקשר ב-2 עמודות במובייל */
+    .contact-section .ContactDetails {
+        width: 100%;
+        align-items: center; 
+        text-align: center;
+    }
+
+    .contact-section .ContactDetails .contact-list {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr; /* 2 עמודות בשורה */
+        gap: 20px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        justify-items: center;
+    }
+
+    .contact-section .ContactDetails .contact-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    .contact-section .ContactDetails .contact-text {
+        text-align: center;
+    }
+
+    .footer-separator {
+        margin: 15px 0;
+    }
+
+    .credits-section {
+        padding-top: 15px;
+    }
+
+    .credits-text {
+        font-size: 0.75rem;
+    }
+}
