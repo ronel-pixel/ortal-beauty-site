@@ -55,11 +55,12 @@ class CloudinaryService {
      * @returns boolean indicating if configuration is valid
      */
     public isConfigured(): boolean {
-        const isConfigured = 
+        const isConfigured = !!(
             cloudinaryConfig.cloudName &&
             cloudinaryConfig.cloudName !== "YOUR_CLOUD_NAME" &&
             cloudinaryConfig.uploadPreset &&
-            cloudinaryConfig.uploadPreset !== "YOUR_UPLOAD_PRESET";
+            cloudinaryConfig.uploadPreset !== "YOUR_UPLOAD_PRESET"
+        );
         
         if (!isConfigured) {
             console.warn("⚠️ Cloudinary is not properly configured. Please verify CloudinaryConfig.ts has valid credentials.");
