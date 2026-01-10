@@ -1,4 +1,7 @@
 import "./HairDesign.css";
+import firstImg from "../../../assets/hairstyle1.jpg.jpg";
+import secondImg from "../../../assets/hairstyle2.jpg.jpg";
+import thirdImg from "../../../assets/hairstyle3.jpg.png";
 
 export function HairDesign() {
     return (
@@ -6,10 +9,13 @@ export function HairDesign() {
 
 			<div className="hair-images-grid">
                 <div className="hair-img">
-                    <img src="https://images.mitchatnim.co.il/customers/80103075/ce7c8ba41db34716b54c6cf4eed4be51_22.jpg" alt="עיצוב שיער 1" />
+                    <img src={firstImg} alt="עיצוב שיער 1" />
                 </div>
                 <div className="hair-img">
-                    <img src="https://hadasholland.com/wp-content/uploads/2020/11/Facetune_30-10-2018-18-01-11-841x1024.jpg" alt="עיצוב שיער 2" />
+                    <img src={secondImg} alt="עיצוב שיער 2" />
+                </div>
+                <div className="hair-img">
+                    <img src={thirdImg} alt="עיצוב שיער 3" />
                 </div>
             </div>
             <div className="hair-content">

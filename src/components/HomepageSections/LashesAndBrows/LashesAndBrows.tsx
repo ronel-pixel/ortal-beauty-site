@@ -1,4 +1,6 @@
 import "./LashesAndBrows.css";
+import firstImg from "../../../assets/elelash1.jpg.jpg";
+import secondImg from "../../../assets/eyelash2.jpg.jpg";
 
 export function LashesAndBrows() {
     return (
@@ -6,7 +8,7 @@ export function LashesAndBrows() {
 
 			<div className="service-card">
                 <div className="service-image">
-                    <img src="https://static.wixstatic.com/media/fc614c_e7f80e792d9540169c378f64fcfe58fc~mv2.jpeg/v1/fill/w_640,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fc614c_e7f80e792d9540169c378f64fcfe58fc~mv2.jpeg" alt="הרמת ריסים" />
+                    <img src={firstImg} alt="הרמת ריסים" />
                 </div>
                 <div className="service-content">
                     <h2>הרמת ריסים</h2>
@@ -21,7 +23,7 @@ export function LashesAndBrows() {
             </div>
             <div className="service-card">
                 <div className="service-image">
-                    <img src="https://www.glowtech.co.il/wp-content/uploads/2023/09/%D7%A4%D7%95%D7%A1%D7%98%D7%99%D7%9D-%D7%AA%D7%94%D7%9C%D7%99%D7%9A-%D7%A2%D7%91%D7%95%D7%93%D7%94-_%D7%A4%D7%95%D7%A1%D7%98-16-03-scaled.jpg" alt="הרמת גבות" />
+                    <img src={secondImg} alt="הרמת גבות" />
                 </div>
                 <div className="service-content">
                     <h2>הרמת גבות</h2>

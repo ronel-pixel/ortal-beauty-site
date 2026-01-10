@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "./About.css";
 import { reviewService } from "../../../Services/ReviewService";
+import ortalJpg from "../../../assets/ortal.jpg.jpg"
 
 export function About() {
 
@@ -17,7 +18,7 @@ export function About() {
 
             <div className="profile-header">
                 <div className="profile-image">
-                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1887&auto=format&fit=crop" alt="אורטל" />
+                    <img src={ortalJpg} alt="אורטל" />
                 </div>
                 <div className="profile-title">
                     <h1>אורטל רחל מדר</h1>
